@@ -1,0 +1,23 @@
+{
+  "name": "rabbit-rogue",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build && node standalone.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@fontsource/anton": "^6.0.1",
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "phaser": "^4.2.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.188.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.2"
+  }
+}

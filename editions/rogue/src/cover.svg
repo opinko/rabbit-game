@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+<defs>
+<linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#060811"/><stop offset=".44" stop-color="#17172d"/><stop offset="1" stop-color="#523898"/></linearGradient>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#edff56"/><stop offset="1" stop-color="#89f600"/></linearGradient>
+<pattern id="dots" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.5" fill="#060810"/></pattern>
+<pattern id="lines" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path fill="#9781ff" d="M0 0h5v18H0z"/></pattern>
+</defs>
+<path fill="url(#bg)" d="M0 0h1280v720H0z"/>
+<path fill="url(#dots)" opacity=".6" d="M0 0h1280v720H0z"/>
+<path fill="#080a15" d="M0 0h704L395 720H0z"/>
+<path fill="url(#lines)" opacity=".14" d="M0 0h690L486 251 0 375zM1280 0v720H680z"/>
+<circle cx="938" cy="361" r="302" fill="url(#sun)"/>
+<circle cx="938" cy="361" r="318" fill="none" stroke="#dcff39" stroke-width="1" stroke-dasharray="480 12 50 36"/>
+<path fill="#49328a" d="M1280 139L1094 199l186-39zM1280 209L993 293l287-59zM1280 246l-166 45 166-39zM620 374l192-38-242 73z"/>
+<path fill="#090a15" d="M1280 303L775 473l505-119zM1280 277L780 418l500-131zM1280 410L432 720h848z"/>
+<!-- torn scarf -->
+<path fill="#fd392e" stroke="#0a0913" stroke-width="9" d="M809 475L1107 387 1055 425 1280 362 1213 403 1322 390 1211 445 1290 439 970 551 1268 519 1103 600 822 598Z"/>
+<path fill="#9e1528" d="M950 498L1251 406 1150 450 1224 433 939 555z"/>
+<!-- ears -->
+<g stroke="#0b0916" stroke-width="10" stroke-linejoin="round">
+<path fill="#c6cee6" d="M827 273L827 197 774 47 785 7 829 27 908 138 944 234Z"/>
+<path fill="#fcfcf6" d="M910 221L968 101 1090 -31 1091 47 1048 151 964 267Z"/>
+</g>
+<path fill="#55468a" d="M813 58l57 79 25 89-41-8zM942 210l48-101 85-104-52 133-66 87z"/>
+<path fill="#191528" d="M970 174l83-122-36 81-45 62zM818 81l48 64 18 62z"/>
+<path fill="#bfff22" d="M966 147l43-61-53 93zM850 137l18 37-6 7z"/>
+<path fill="#0b0916" d="M965 92l71 55-13 15-65-57zM952 118l66 49-6 9-65-48z"/>
+<!-- jacket and shoulders -->
+<path fill="#151427" stroke="#070815" stroke-width="12" d="M555 736L632 634 765 520 964 444 1106 487 1322 696 1290 740Z"/>
+<path fill="#6355ab" d="M667 609l135-98 186-49 140 44 156 156-196-134-113-5 75-28-241 69-131 142 44-86-115 93z"/>
+<path fill="#37325b" d="M852 724L954 572l118-26 144 92-105-29 89 115z"/>
+<path fill="#0b0c19" d="M875 727L984 584l81-15 119 111 96 39z"/>
+<path fill="#ccff2a" d="M946 684l53-77 28-6-53 78zM983 678l52-77 12-2-53 77zM722 587l-113 132h-36z"/>
+<!-- fur -->
+<path fill="#f3f5ff" stroke="#0c0b1b" stroke-width="12" d="M744 292L803 218 776 223 858 180 936 190 1010 229 1085 214 1049 257 1107 253 1059 309 1106 300 1063 367 1114 362 973 456 836 499 754 476 697 415 689 371Z"/>
+<path fill="#adb4d0" d="M784 246l72-53 92 13-38 7 77 19-75 3 35 26-90-27-70 11zM1029 249l37-20-62 61 74-23-93 99 32-13-57 73-135 52 50-61 58-48z"/>
+<path fill="url(#dots)" opacity=".4" d="M1040 259l-90 160-115 60 41-47z"/>
+<!-- visor -->
+<path fill="#0a0914" d="M683 378L750 288 824 311 1013 251 950 337 861 394 765 426 702 410Z"/>
+<path fill="#392f62" d="M763 304l67 22 133-49-91 46-45 14zM768 409l101-41 73-49-57 54z"/>
+<path fill="#caff13" d="M792 345l141-43-78 57-42 5zM705 374l45-52-16 51z"/>
+<path fill="#fff" d="M810 346l99-34-68 37z"/>
+<path fill="#1a172c" d="M701 367l34 13-28 25-26-19zM748 401l60-18-36 30z"/>
+<!-- headset -->
+<path fill="#28243c" stroke="#0b0a14" stroke-width="11" d="M983 274l48-14 40 33-11 60-50 38-52-20-10-47z"/>
+<path fill="#7666ca" d="M988 279l40-11 22 17-44 7-44 57-6-22zM971 364l44-8 43-51-6 40-43 35z"/>
+<path fill="#d3ff33" d="M985 340l24-35 22-4-25 35z"/>
+<!-- respirator -->
+<path fill="#19172c" stroke="#080915" stroke-width="9" d="M697 395l45 3 62-27 46 7 81-39-56 96-47 50-75-18-40-26z"/>
+<path fill="#54498b" d="M712 404l30 1 61-26 36 6-84 34-32 11zM755 446l67-42 74-39-33 54-45 36z"/>
+<path fill="#090a15" d="M761 427l41-24-11 13-32 19zM777 436l51-30-13 14-35 20zM798 442l46-26-21 22z"/>
+<!-- scarf -->
+<path fill="#ff3d32" stroke="#090916" stroke-width="9" d="M708 446l69 17 85-12 149-66 48 7-41 53 24 11-90 80-156 70-41-66-34-20 8-30z"/>
+<path fill="#aa1234" d="M726 460l69 12 81-20-105 43zM753 508l121-26 150-78-72 66 44-13-154 89 110-44-146 86-27-47 62-25z"/>
+<path fill="#ff9471" d="M779 462l73-10 110-43-92 45-61 17zM780 509l94-30-71 30z"/>
+<path fill="#cbff2b" d="M1280 575l-225 122 225-97zM1280 614l-177 81 177-68zM478 645l208-128-127 90zM529 667l109-79-96 75z"/>
+<path fill="url(#dots)" opacity=".45" d="M1280 425v295H927zM564 720l216-141 63 141z"/>
+</svg>
