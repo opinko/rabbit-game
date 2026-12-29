@@ -1,4 +1,4 @@
-# Tri 3D verzie hry
+# Štyri 3D verzie hry
 
 Stiahni si HTML súbor a otvor ho v prehliadači s WebGL 2. Každá verzia obsahuje celú hru vrátane grafiky a zvukov. Na hranie nepotrebuješ inštaláciu ani internet.
 
@@ -7,6 +7,9 @@ Stiahni si HTML súbor a otvor ho v prehliadači s WebGL 2. Každá verzia obsah
 | Zajko Utekajko 3D • deň | [HTML](https://raw.githubusercontent.com/opinko/rabbit-game/3d-editions/editions/downloads/Zajko-3D.html) | [Projekt](editions/day) · [ZIP](editions/downloads/rabbit-game-3d.zip) | [Menu](editions/previews/Zajko-3D.jpg) |
 | Zajko Utekajko 3D • noc | [HTML](https://raw.githubusercontent.com/opinko/rabbit-game/3d-editions/editions/downloads/Zajko-3D-Noc.html) | [Projekt](editions/night) · [ZIP](editions/downloads/rabbit-game-3d-noc.zip) | [Menu](editions/previews/Zajko-3D-Noc.jpg) |
 | Rabbit Rogue | [HTML](https://raw.githubusercontent.com/opinko/rabbit-game/3d-editions/editions/downloads/Rabbit-Rogue.html) | [Projekt](editions/rogue) · [ZIP](editions/downloads/rabbit-rogue.zip) | [Menu](editions/previews/Rabbit-Rogue.jpg) · [Trať](editions/previews/Rabbit-Rogue-Run.jpg) |
+| Blood Harvest • Krvavá žatva (18+) | [HTML](https://github.com/opinko/rabbit-game/raw/refs/heads/3d-editions/editions/downloads/Blood-Harvest.html) | [Projekt](editions/blood-harvest) · [ZIP](editions/downloads/blood-harvest.zip) | [Menu](editions/previews/Blood-Harvest.jpg) · [Trať](editions/previews/Blood-Harvest-Run.jpg) |
+
+Blood Harvest je hororová verzia pre dospelých. Obsahuje štylizovanú krv a zvuky tlkotu srdca.
 
 Ak prehliadač zobrazí zdrojový text, ulož odkaz ako súbor s príponou `.html`. Na vývoj otvor priečinok príslušnej verzie a postupuj podľa jeho README.
 
